@@ -1,0 +1,14 @@
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\bin\Debug\net8.0\ZombieEscape.exe
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\bin\Debug\net8.0\ZombieEscape.deps.json
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\bin\Debug\net8.0\ZombieEscape.runtimeconfig.json
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\bin\Debug\net8.0\ZombieEscape.dll
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\bin\Debug\net8.0\ZombieEscape.pdb
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\obj\Debug\net8.0\ZombieEscape.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\obj\Debug\net8.0\ZombieEscape.AssemblyInfoInputs.cache
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\obj\Debug\net8.0\ZombieEscape.AssemblyInfo.cs
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\obj\Debug\net8.0\ZombieEscape.csproj.CoreCompileInputs.cache
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\obj\Debug\net8.0\ZombieEscape.dll
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\obj\Debug\net8.0\refint\ZombieEscape.dll
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\obj\Debug\net8.0\ZombieEscape.pdb
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\obj\Debug\net8.0\ZombieEscape.genruntimeconfig.cache
+C:\Users\mursa\source\repos\ZombieEscape\ZombieEscape\obj\Debug\net8.0\ref\ZombieEscape.dll

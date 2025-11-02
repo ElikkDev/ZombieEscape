@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|c:\\users\\mursa\\source\\repos\\zombieescape\\zombieescape\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|solutionrelative:zombieescape\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|c:\\users\\mursa\\source\\repos\\zombieescape\\zombieescape\\zombie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|solutionrelative:zombieescape\\zombie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|c:\\users\\mursa\\source\\repos\\zombieescape\\zombieescape\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|solutionrelative:zombieescape\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|c:\\users\\mursa\\source\\repos\\zombieescape\\zombieescape\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|solutionrelative:zombieescape\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|c:\\users\\mursa\\source\\repos\\zombieescape\\zombieescape\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|solutionrelative:zombieescape\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|c:\\users\\mursa\\source\\repos\\zombieescape\\zombieescape\\healthpack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|solutionrelative:zombieescape\\healthpack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HealthPack.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\HealthPack.cs",
+              "RelativeDocumentMoniker": "ZombieEscape\\HealthPack.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\HealthPack.cs",
+              "RelativeToolTip": "ZombieEscape\\HealthPack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:44:25.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Bullet.cs",
+              "RelativeDocumentMoniker": "ZombieEscape\\Bullet.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Bullet.cs",
+              "RelativeToolTip": "ZombieEscape\\Bullet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:16:22.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Game.cs",
+              "RelativeDocumentMoniker": "ZombieEscape\\Game.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Game.cs",
+              "RelativeToolTip": "ZombieEscape\\Game.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:15:56.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Zombie.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Zombie.cs",
+              "RelativeDocumentMoniker": "ZombieEscape\\Zombie.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Zombie.cs",
+              "RelativeToolTip": "ZombieEscape\\Zombie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:52:01.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Player.cs",
+              "RelativeDocumentMoniker": "ZombieEscape\\Player.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Player.cs",
+              "RelativeToolTip": "ZombieEscape\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:51:47.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Program.cs",
+              "RelativeDocumentMoniker": "ZombieEscape\\Program.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Program.cs",
+              "RelativeToolTip": "ZombieEscape\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:42:13.152Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
