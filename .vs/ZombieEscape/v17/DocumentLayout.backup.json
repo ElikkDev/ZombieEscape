@@ -15,10 +15,6 @@
       "RelativeMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|solutionrelative:zombieescape\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|c:\\users\\mursa\\source\\repos\\zombieescape\\zombieescape\\input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|solutionrelative:zombieescape\\input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|c:\\users\\mursa\\source\\repos\\zombieescape\\zombieescape\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E448E7FA-B7D3-4975-9D7E-6BC5E7CC6487}|ZombieEscape\\ZombieEscape.csproj|solutionrelative:zombieescape\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -38,11 +34,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "HealthPack.cs",
               "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\HealthPack.cs",
               "RelativeDocumentMoniker": "ZombieEscape\\HealthPack.cs",
@@ -56,19 +52,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Input.cs",
-              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Input.cs",
-              "RelativeDocumentMoniker": "ZombieEscape\\Input.cs",
-              "ToolTip": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Input.cs",
-              "RelativeToolTip": "ZombieEscape\\Input.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-02T10:16:32.561Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "Bullet.cs",
               "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Bullet.cs",
               "RelativeDocumentMoniker": "ZombieEscape\\Bullet.cs",
@@ -120,7 +103,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\ZombieEscape\\ZombieEscape\\Program.cs",
               "RelativeDocumentMoniker": "ZombieEscape\\Program.cs",

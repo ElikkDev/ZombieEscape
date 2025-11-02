@@ -57,7 +57,7 @@ class Game
 
     private void Update()
     {
-        // Update bullets
+        
         for (int i = 0; i < _bullets.Count; i++)
         {
             _bullets[i].Update(Width, Height);
@@ -69,7 +69,7 @@ class Game
             }
         }
 
-        // Spawn zombies
+        
         _spawnTimer++;
         if (_spawnTimer >= 20)
         {
@@ -77,7 +77,7 @@ class Game
             _spawnTimer = 0;
         }
 
-        // Spawn health packs случайно
+        
         if (_random.Next(50) == 0)
         {
             int x = _random.Next(Width);
@@ -85,12 +85,12 @@ class Game
             _healthPacks.Add(new HealthPack(x, y));
         }
 
-        // Move zombies
+        
         foreach (var zombie in _zombies)
         {
             zombie.MoveTowards(_player.X, _player.Y);
 
-            // Урон от зомби
+          
             if (zombie.X == _player.X && zombie.Y == _player.Y)
             {
                 _player.TakeDamage(20);
@@ -104,7 +104,7 @@ class Game
             }
         }
 
-        // Bullet → Zombie collision
+  
         foreach (var bullet in _bullets)
         {
             foreach (var zombie in _zombies)
@@ -121,7 +121,7 @@ class Game
         _zombies.RemoveAll(z => !z.IsAlive);
         _bullets.RemoveAll(b => !b.IsActive);
 
-        // Player → HealthPack collision
+        
         foreach (var pack in _healthPacks)
         {
             if (pack.IsActive && pack.X == _player.X && pack.Y == _player.Y)
@@ -137,15 +137,15 @@ class Game
     {
         Console.Clear();
 
-        // Draw UI
+       
         Console.SetCursorPosition(0, 0);
         Console.WriteLine($"HP: {_player.HP}   Score: {_score}");
 
-        // Draw player
+     
         Console.SetCursorPosition(_player.X, _player.Y);
         Console.Write(_player.Symbol);
 
-        // Draw bullets
+       
         foreach (var bullet in _bullets)
         {
             if (bullet.X >= 0 && bullet.X < Width && bullet.Y >= 0 && bullet.Y < Height)
@@ -155,7 +155,7 @@ class Game
             }
         }
 
-        // Draw zombies
+        
         foreach (var zombie in _zombies)
         {
             if (zombie.X >= 0 && zombie.X < Width && zombie.Y >= 0 && zombie.Y < Height)
@@ -165,7 +165,7 @@ class Game
             }
         }
 
-        // Draw health packs
+       
         foreach (var pack in _healthPacks)
         {
             Console.SetCursorPosition(pack.X, pack.Y);
